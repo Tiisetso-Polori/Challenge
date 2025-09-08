@@ -32,7 +32,7 @@ class Main {
         System.out.println("Basic Selection Sort: " + Arrays.toString(sort.selectionSort(list)));
         System.out.println("Improved Selection Sort: " + Arrays.toString(sort.selectionSorter(list)));
         System.out.println("Basic Insertion Sort : "+ Arrays.toString(sort.insertionSort(list)));
-        sort.quickSort(list, 0, -1);
+        //sort.quickSort(list, 0, -1);
         System.out.println("Basic Quick Sort: " + Arrays.toString(list));
     }
 
